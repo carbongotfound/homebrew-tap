@@ -3,6 +3,8 @@
 Homebrew casks for [Altitude](https://github.com/carbongotfound/altitude), a computer-use assistant for macOS.
 
 ```sh
+brew tap carbongotfound/tap
+brew trust --cask carbongotfound/tap/altitude   # Homebrew 7 and later; leave out on older versions
 brew install --cask carbongotfound/tap/altitude
 ```
 
