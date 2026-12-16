@@ -1,6 +1,6 @@
 cask "altitude" do
-  version "1.1.0"
-  sha256 "71706e5c1fde41849a4f7f9a7d00e9a3822797126934bb8def803527a8c8f84f"
+  version "1.1.1"
+  sha256 "b8c409fecfc215ea6a8a14310f35f027ef6344888d3769a9b6130a5a39b97dcc"
 
   url "https://github.com/carbongotfound/altitude/releases/download/v#{version}/Altitude.dmg"
   name "Altitude"
